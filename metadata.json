@@ -1,0 +1,5 @@
+{
+  "name": "CodeXplain",
+  "description": "A powerful AI-driven code explanation tool for computer science students. Paste any code snippet and get clear, line-by-line breakdowns and high-level summaries.",
+  "requestFramePermissions": []
+}
